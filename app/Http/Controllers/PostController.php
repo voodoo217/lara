@@ -8,6 +8,7 @@
 		    {
                 return view('post.show', ['name' => 'Hello', 'surename' => 'World']);
             }
+
 			
 		}
 ?>
